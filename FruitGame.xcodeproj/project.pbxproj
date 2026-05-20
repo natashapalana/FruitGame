@@ -1,0 +1,576 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4B29C3812836D25D00674B1C /* SecondModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C3802836D25D00674B1C /* SecondModeViewController.swift */; };
+		4B29C3842836D27D00674B1C /* SecondModeQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C3832836D27D00674B1C /* SecondModeQuestion.swift */; };
+		4B29C3872836D29A00674B1C /* SecondModeQuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C3862836D29A00674B1C /* SecondModeQuestionBank.swift */; };
+		4B29C38C2836D51F00674B1C /* ThirdModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C38B2836D51F00674B1C /* ThirdModeViewController.swift */; };
+		4B29C3902836D54300674B1C /* ThirdModeQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C38F2836D54300674B1C /* ThirdModeQuestion.swift */; };
+		4B29C3932836D55F00674B1C /* ThirdModeQuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B29C3922836D55F00674B1C /* ThirdModeQuestionBank.swift */; };
+		4B44FC3B2832FEF900A3830B /* SoundsCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B44FC3A2832FEF900A3830B /* SoundsCollectionViewController.swift */; };
+		4B44FC3F283304A100A3830B /* SoundCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B44FC3E283304A100A3830B /* SoundCell.swift */; };
+		4B44FC432833075200A3830B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4B696EE92821CF8300791932 /* Main.storyboard */; };
+		4B51EF0D2825CEA2009B61F1 /* Sound2ndViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B51EF0C2825CEA2009B61F1 /* Sound2ndViewController.swift */; };
+		4B537B3F28232924008A0668 /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B537B3E28232924008A0668 /* MainViewController.swift */; };
+		4B696EE42821CF8300791932 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B696EE32821CF8300791932 /* AppDelegate.swift */; };
+		4B696EE62821CF8300791932 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B696EE52821CF8300791932 /* SceneDelegate.swift */; };
+		4B696EE82821CF8300791932 /* RandomViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B696EE72821CF8300791932 /* RandomViewController.swift */; };
+		4B696EED2821CF8300791932 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4B696EEC2821CF8300791932 /* Assets.xcassets */; };
+		4B696EF02821CF8300791932 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4B696EEE2821CF8300791932 /* LaunchScreen.storyboard */; };
+		4B910565283436FF007E0A66 /* Apple.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910534283434D1007E0A66 /* Apple.m4a */; };
+		4B910566283436FF007E0A66 /* Apricots.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910530283434D1007E0A66 /* Apricots.m4a */; };
+		4B910567283436FF007E0A66 /* Avocado.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910542283434D1007E0A66 /* Avocado.m4a */; };
+		4B910568283436FF007E0A66 /* Banana.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910545283434D2007E0A66 /* Banana.m4a */; };
+		4B910569283436FF007E0A66 /* Blueberries.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910539283434D1007E0A66 /* Blueberries.m4a */; };
+		4B91056A283436FF007E0A66 /* Cantaloupe.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910540283434D1007E0A66 /* Cantaloupe.m4a */; };
+		4B91056B283436FF007E0A66 /* Cherry.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910541283434D1007E0A66 /* Cherry.m4a */; };
+		4B91056C283436FF007E0A66 /* Coconut.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053F283434D1007E0A66 /* Coconut.m4a */; };
+		4B91056D283436FF007E0A66 /* Dragon fruit.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910537283434D1007E0A66 /* Dragon fruit.m4a */; };
+		4B91056E283436FF007E0A66 /* Grape.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910531283434D1007E0A66 /* Grape.m4a */; };
+		4B91056F283436FF007E0A66 /* Grapefruit.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91052E283434D1007E0A66 /* Grapefruit.m4a */; };
+		4B910570283436FF007E0A66 /* Jackfruit.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053C283434D1007E0A66 /* Jackfruit.m4a */; };
+		4B910571283436FF007E0A66 /* Kiwi.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91052F283434D1007E0A66 /* Kiwi.m4a */; };
+		4B910572283436FF007E0A66 /* Lemon.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910543283434D2007E0A66 /* Lemon.m4a */; };
+		4B910573283436FF007E0A66 /* Mango.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053A283434D1007E0A66 /* Mango.m4a */; };
+		4B910574283436FF007E0A66 /* Orange.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910544283434D2007E0A66 /* Orange.m4a */; };
+		4B910575283436FF007E0A66 /* Papaya.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053D283434D1007E0A66 /* Papaya.m4a */; };
+		4B910576283436FF007E0A66 /* Peach.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910538283434D1007E0A66 /* Peach.m4a */; };
+		4B910577283436FF007E0A66 /* Pear.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053B283434D1007E0A66 /* Pear.m4a */; };
+		4B910578283436FF007E0A66 /* Pineapple.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B91053E283434D1007E0A66 /* Pineapple.m4a */; };
+		4B910579283436FF007E0A66 /* Plum.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910536283434D1007E0A66 /* Plum.m4a */; };
+		4B91057A283436FF007E0A66 /* Raspberry.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910535283434D1007E0A66 /* Raspberry.m4a */; };
+		4B91057B283436FF007E0A66 /* Strawberry.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910532283434D1007E0A66 /* Strawberry.m4a */; };
+		4B91057C283436FF007E0A66 /* Watermelon.m4a in Resources */ = {isa = PBXBuildFile; fileRef = 4B910533283434D1007E0A66 /* Watermelon.m4a */; };
+		4B91057F283439A8007E0A66 /* Sounds.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B91057E283439A8007E0A66 /* Sounds.swift */; };
+		4BBBD6F328247E1F004EE824 /* SoundViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BBBD6F228247E1F004EE824 /* SoundViewController.swift */; };
+		4BC57DE6282EF9F600DCA067 /* FruitCollectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC57DE5282EF9F600DCA067 /* FruitCollectionViewController.swift */; };
+		4BC57DE9282EFC7D00DCA067 /* FruitCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC57DE8282EFC7D00DCA067 /* FruitCell.swift */; };
+		4BC57DED282EFFA100DCA067 /* Fruits.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BC57DEC282EFFA100DCA067 /* Fruits.swift */; };
+		4BF71A5C282B0D1F00C7B4E6 /* FirstModeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF71A5B282B0D1F00C7B4E6 /* FirstModeViewController.swift */; };
+		4BF71A5F282B173B00C7B4E6 /* FirstModeQuestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF71A5E282B173B00C7B4E6 /* FirstModeQuestion.swift */; };
+		4BF71A62282B19EB00C7B4E6 /* FirstModeQuestionBank.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF71A61282B19EB00C7B4E6 /* FirstModeQuestionBank.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4B29C3802836D25D00674B1C /* SecondModeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondModeViewController.swift; sourceTree = "<group>"; };
+		4B29C3832836D27D00674B1C /* SecondModeQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondModeQuestion.swift; sourceTree = "<group>"; };
+		4B29C3862836D29A00674B1C /* SecondModeQuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondModeQuestionBank.swift; sourceTree = "<group>"; };
+		4B29C38B2836D51F00674B1C /* ThirdModeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirdModeViewController.swift; sourceTree = "<group>"; };
+		4B29C38F2836D54300674B1C /* ThirdModeQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirdModeQuestion.swift; sourceTree = "<group>"; };
+		4B29C3922836D55F00674B1C /* ThirdModeQuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThirdModeQuestionBank.swift; sourceTree = "<group>"; };
+		4B44FC3A2832FEF900A3830B /* SoundsCollectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundsCollectionViewController.swift; sourceTree = "<group>"; };
+		4B44FC3E283304A100A3830B /* SoundCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundCell.swift; sourceTree = "<group>"; };
+		4B51EF0C2825CEA2009B61F1 /* Sound2ndViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sound2ndViewController.swift; sourceTree = "<group>"; };
+		4B537B3E28232924008A0668 /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
+		4B696EE02821CF8300791932 /* FruitGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FruitGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B696EE32821CF8300791932 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4B696EE52821CF8300791932 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4B696EE72821CF8300791932 /* RandomViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomViewController.swift; sourceTree = "<group>"; };
+		4B696EEA2821CF8300791932 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		4B696EEC2821CF8300791932 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4B696EEF2821CF8300791932 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4B696EF12821CF8300791932 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4B91052E283434D1007E0A66 /* Grapefruit.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Grapefruit.m4a; sourceTree = "<group>"; };
+		4B91052F283434D1007E0A66 /* Kiwi.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Kiwi.m4a; sourceTree = "<group>"; };
+		4B910530283434D1007E0A66 /* Apricots.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Apricots.m4a; sourceTree = "<group>"; };
+		4B910531283434D1007E0A66 /* Grape.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Grape.m4a; sourceTree = "<group>"; };
+		4B910532283434D1007E0A66 /* Strawberry.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Strawberry.m4a; sourceTree = "<group>"; };
+		4B910533283434D1007E0A66 /* Watermelon.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Watermelon.m4a; sourceTree = "<group>"; };
+		4B910534283434D1007E0A66 /* Apple.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Apple.m4a; sourceTree = "<group>"; };
+		4B910535283434D1007E0A66 /* Raspberry.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Raspberry.m4a; sourceTree = "<group>"; };
+		4B910536283434D1007E0A66 /* Plum.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Plum.m4a; sourceTree = "<group>"; };
+		4B910537283434D1007E0A66 /* Dragon fruit.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Dragon fruit.m4a"; sourceTree = "<group>"; };
+		4B910538283434D1007E0A66 /* Peach.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Peach.m4a; sourceTree = "<group>"; };
+		4B910539283434D1007E0A66 /* Blueberries.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Blueberries.m4a; sourceTree = "<group>"; };
+		4B91053A283434D1007E0A66 /* Mango.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Mango.m4a; sourceTree = "<group>"; };
+		4B91053B283434D1007E0A66 /* Pear.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Pear.m4a; sourceTree = "<group>"; };
+		4B91053C283434D1007E0A66 /* Jackfruit.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Jackfruit.m4a; sourceTree = "<group>"; };
+		4B91053D283434D1007E0A66 /* Papaya.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Papaya.m4a; sourceTree = "<group>"; };
+		4B91053E283434D1007E0A66 /* Pineapple.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Pineapple.m4a; sourceTree = "<group>"; };
+		4B91053F283434D1007E0A66 /* Coconut.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Coconut.m4a; sourceTree = "<group>"; };
+		4B910540283434D1007E0A66 /* Cantaloupe.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Cantaloupe.m4a; sourceTree = "<group>"; };
+		4B910541283434D1007E0A66 /* Cherry.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Cherry.m4a; sourceTree = "<group>"; };
+		4B910542283434D1007E0A66 /* Avocado.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Avocado.m4a; sourceTree = "<group>"; };
+		4B910543283434D2007E0A66 /* Lemon.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Lemon.m4a; sourceTree = "<group>"; };
+		4B910544283434D2007E0A66 /* Orange.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Orange.m4a; sourceTree = "<group>"; };
+		4B910545283434D2007E0A66 /* Banana.m4a */ = {isa = PBXFileReference; lastKnownFileType = file; path = Banana.m4a; sourceTree = "<group>"; };
+		4B91057E283439A8007E0A66 /* Sounds.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sounds.swift; sourceTree = "<group>"; };
+		4BBBD6F228247E1F004EE824 /* SoundViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundViewController.swift; sourceTree = "<group>"; };
+		4BC57DE5282EF9F600DCA067 /* FruitCollectionViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitCollectionViewController.swift; sourceTree = "<group>"; };
+		4BC57DE8282EFC7D00DCA067 /* FruitCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FruitCell.swift; sourceTree = "<group>"; };
+		4BC57DEC282EFFA100DCA067 /* Fruits.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fruits.swift; sourceTree = "<group>"; };
+		4BF71A5B282B0D1F00C7B4E6 /* FirstModeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstModeViewController.swift; sourceTree = "<group>"; };
+		4BF71A5E282B173B00C7B4E6 /* FirstModeQuestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstModeQuestion.swift; sourceTree = "<group>"; };
+		4BF71A61282B19EB00C7B4E6 /* FirstModeQuestionBank.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstModeQuestionBank.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B696EDD2821CF8300791932 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4B29C38A2836D4DF00674B1C /* ThirdModeMultipleChoice */ = {
+			isa = PBXGroup;
+			children = (
+				4B29C38B2836D51F00674B1C /* ThirdModeViewController.swift */,
+				4B29C38F2836D54300674B1C /* ThirdModeQuestion.swift */,
+				4B29C3922836D55F00674B1C /* ThirdModeQuestionBank.swift */,
+			);
+			path = ThirdModeMultipleChoice;
+			sourceTree = "<group>";
+		};
+		4B44FC392832FE9B00A3830B /* SoundCollectionView */ = {
+			isa = PBXGroup;
+			children = (
+				4B44FC3A2832FEF900A3830B /* SoundsCollectionViewController.swift */,
+				4B91057E283439A8007E0A66 /* Sounds.swift */,
+				4B44FC3E283304A100A3830B /* SoundCell.swift */,
+			);
+			path = SoundCollectionView;
+			sourceTree = "<group>";
+		};
+		4B696ED72821CF8200791932 = {
+			isa = PBXGroup;
+			children = (
+				4B696EE22821CF8300791932 /* FruitGame */,
+				4B696EE12821CF8300791932 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4B696EE12821CF8300791932 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B696EE02821CF8300791932 /* FruitGame.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4B696EE22821CF8300791932 /* FruitGame */ = {
+			isa = PBXGroup;
+			children = (
+				4BC57DEB282EFF4C00DCA067 /* FruitCollectionView */,
+				4B44FC392832FE9B00A3830B /* SoundCollectionView */,
+				4BFBA4F6282C618E00AEDAFF /* FirstModeMultipleChoice */,
+				4B91058C2834536C007E0A66 /* SecondModeMultipleChoice */,
+				4B29C38A2836D4DF00674B1C /* ThirdModeMultipleChoice */,
+				4B696EE32821CF8300791932 /* AppDelegate.swift */,
+				4B696EE52821CF8300791932 /* SceneDelegate.swift */,
+				4B696EE92821CF8300791932 /* Main.storyboard */,
+				4BFBA4F7282C61B500AEDAFF /* Sounds */,
+				4BFBA4F8282C61DB00AEDAFF /* Main */,
+				4B696EEC2821CF8300791932 /* Assets.xcassets */,
+				4B696EEE2821CF8300791932 /* LaunchScreen.storyboard */,
+				4B696EF12821CF8300791932 /* Info.plist */,
+				4BFBA4F9282C61EE00AEDAFF /* Random */,
+			);
+			path = FruitGame;
+			sourceTree = "<group>";
+		};
+		4B91058C2834536C007E0A66 /* SecondModeMultipleChoice */ = {
+			isa = PBXGroup;
+			children = (
+				4B29C3802836D25D00674B1C /* SecondModeViewController.swift */,
+				4B29C3832836D27D00674B1C /* SecondModeQuestion.swift */,
+				4B29C3862836D29A00674B1C /* SecondModeQuestionBank.swift */,
+			);
+			path = SecondModeMultipleChoice;
+			sourceTree = "<group>";
+		};
+		4BC57DEB282EFF4C00DCA067 /* FruitCollectionView */ = {
+			isa = PBXGroup;
+			children = (
+				4BC57DE5282EF9F600DCA067 /* FruitCollectionViewController.swift */,
+				4BC57DEC282EFFA100DCA067 /* Fruits.swift */,
+				4BC57DE8282EFC7D00DCA067 /* FruitCell.swift */,
+			);
+			path = FruitCollectionView;
+			sourceTree = "<group>";
+		};
+		4BFBA4F6282C618E00AEDAFF /* FirstModeMultipleChoice */ = {
+			isa = PBXGroup;
+			children = (
+				4BF71A5B282B0D1F00C7B4E6 /* FirstModeViewController.swift */,
+				4BF71A5E282B173B00C7B4E6 /* FirstModeQuestion.swift */,
+				4BF71A61282B19EB00C7B4E6 /* FirstModeQuestionBank.swift */,
+			);
+			path = FirstModeMultipleChoice;
+			sourceTree = "<group>";
+		};
+		4BFBA4F7282C61B500AEDAFF /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				4BBBD6F228247E1F004EE824 /* SoundViewController.swift */,
+				4B51EF0C2825CEA2009B61F1 /* Sound2ndViewController.swift */,
+				4B910534283434D1007E0A66 /* Apple.m4a */,
+				4B910530283434D1007E0A66 /* Apricots.m4a */,
+				4B910542283434D1007E0A66 /* Avocado.m4a */,
+				4B910545283434D2007E0A66 /* Banana.m4a */,
+				4B910539283434D1007E0A66 /* Blueberries.m4a */,
+				4B910540283434D1007E0A66 /* Cantaloupe.m4a */,
+				4B910541283434D1007E0A66 /* Cherry.m4a */,
+				4B91053F283434D1007E0A66 /* Coconut.m4a */,
+				4B910537283434D1007E0A66 /* Dragon fruit.m4a */,
+				4B910531283434D1007E0A66 /* Grape.m4a */,
+				4B91052E283434D1007E0A66 /* Grapefruit.m4a */,
+				4B91053C283434D1007E0A66 /* Jackfruit.m4a */,
+				4B91052F283434D1007E0A66 /* Kiwi.m4a */,
+				4B910543283434D2007E0A66 /* Lemon.m4a */,
+				4B91053A283434D1007E0A66 /* Mango.m4a */,
+				4B910544283434D2007E0A66 /* Orange.m4a */,
+				4B91053D283434D1007E0A66 /* Papaya.m4a */,
+				4B910538283434D1007E0A66 /* Peach.m4a */,
+				4B91053B283434D1007E0A66 /* Pear.m4a */,
+				4B91053E283434D1007E0A66 /* Pineapple.m4a */,
+				4B910536283434D1007E0A66 /* Plum.m4a */,
+				4B910535283434D1007E0A66 /* Raspberry.m4a */,
+				4B910532283434D1007E0A66 /* Strawberry.m4a */,
+				4B910533283434D1007E0A66 /* Watermelon.m4a */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		4BFBA4F8282C61DB00AEDAFF /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				4B537B3E28232924008A0668 /* MainViewController.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		4BFBA4F9282C61EE00AEDAFF /* Random */ = {
+			isa = PBXGroup;
+			children = (
+				4B696EE72821CF8300791932 /* RandomViewController.swift */,
+			);
+			path = Random;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4B696EDF2821CF8300791932 /* FruitGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B696EF42821CF8300791932 /* Build configuration list for PBXNativeTarget "FruitGame" */;
+			buildPhases = (
+				4B696EDC2821CF8300791932 /* Sources */,
+				4B696EDD2821CF8300791932 /* Frameworks */,
+				4B696EDE2821CF8300791932 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FruitGame;
+			productName = FruitGame;
+			productReference = 4B696EE02821CF8300791932 /* FruitGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4B696ED82821CF8200791932 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+				TargetAttributes = {
+					4B696EDF2821CF8300791932 = {
+						CreatedOnToolsVersion = 12.4;
+					};
+				};
+			};
+			buildConfigurationList = 4B696EDB2821CF8200791932 /* Build configuration list for PBXProject "FruitGame" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 4B696ED72821CF8200791932;
+			productRefGroup = 4B696EE12821CF8300791932 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B696EDF2821CF8300791932 /* FruitGame */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4B696EDE2821CF8300791932 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B910565283436FF007E0A66 /* Apple.m4a in Resources */,
+				4B910566283436FF007E0A66 /* Apricots.m4a in Resources */,
+				4B910567283436FF007E0A66 /* Avocado.m4a in Resources */,
+				4B910568283436FF007E0A66 /* Banana.m4a in Resources */,
+				4B910569283436FF007E0A66 /* Blueberries.m4a in Resources */,
+				4B91056A283436FF007E0A66 /* Cantaloupe.m4a in Resources */,
+				4B91056B283436FF007E0A66 /* Cherry.m4a in Resources */,
+				4B91056C283436FF007E0A66 /* Coconut.m4a in Resources */,
+				4B91056D283436FF007E0A66 /* Dragon fruit.m4a in Resources */,
+				4B91056E283436FF007E0A66 /* Grape.m4a in Resources */,
+				4B91056F283436FF007E0A66 /* Grapefruit.m4a in Resources */,
+				4B910570283436FF007E0A66 /* Jackfruit.m4a in Resources */,
+				4B910571283436FF007E0A66 /* Kiwi.m4a in Resources */,
+				4B910572283436FF007E0A66 /* Lemon.m4a in Resources */,
+				4B910573283436FF007E0A66 /* Mango.m4a in Resources */,
+				4B910574283436FF007E0A66 /* Orange.m4a in Resources */,
+				4B910575283436FF007E0A66 /* Papaya.m4a in Resources */,
+				4B910576283436FF007E0A66 /* Peach.m4a in Resources */,
+				4B910577283436FF007E0A66 /* Pear.m4a in Resources */,
+				4B910578283436FF007E0A66 /* Pineapple.m4a in Resources */,
+				4B910579283436FF007E0A66 /* Plum.m4a in Resources */,
+				4B91057A283436FF007E0A66 /* Raspberry.m4a in Resources */,
+				4B91057B283436FF007E0A66 /* Strawberry.m4a in Resources */,
+				4B91057C283436FF007E0A66 /* Watermelon.m4a in Resources */,
+				4B44FC432833075200A3830B /* Main.storyboard in Resources */,
+				4B696EF02821CF8300791932 /* LaunchScreen.storyboard in Resources */,
+				4B696EED2821CF8300791932 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B696EDC2821CF8300791932 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B29C3842836D27D00674B1C /* SecondModeQuestion.swift in Sources */,
+				4BF71A5F282B173B00C7B4E6 /* FirstModeQuestion.swift in Sources */,
+				4B44FC3F283304A100A3830B /* SoundCell.swift in Sources */,
+				4B696EE82821CF8300791932 /* RandomViewController.swift in Sources */,
+				4B51EF0D2825CEA2009B61F1 /* Sound2ndViewController.swift in Sources */,
+				4B696EE42821CF8300791932 /* AppDelegate.swift in Sources */,
+				4BF71A5C282B0D1F00C7B4E6 /* FirstModeViewController.swift in Sources */,
+				4BC57DE6282EF9F600DCA067 /* FruitCollectionViewController.swift in Sources */,
+				4B696EE62821CF8300791932 /* SceneDelegate.swift in Sources */,
+				4BC57DE9282EFC7D00DCA067 /* FruitCell.swift in Sources */,
+				4B29C3812836D25D00674B1C /* SecondModeViewController.swift in Sources */,
+				4BC57DED282EFFA100DCA067 /* Fruits.swift in Sources */,
+				4B29C38C2836D51F00674B1C /* ThirdModeViewController.swift in Sources */,
+				4BF71A62282B19EB00C7B4E6 /* FirstModeQuestionBank.swift in Sources */,
+				4B29C3902836D54300674B1C /* ThirdModeQuestion.swift in Sources */,
+				4B537B3F28232924008A0668 /* MainViewController.swift in Sources */,
+				4B91057F283439A8007E0A66 /* Sounds.swift in Sources */,
+				4B44FC3B2832FEF900A3830B /* SoundsCollectionViewController.swift in Sources */,
+				4B29C3872836D29A00674B1C /* SecondModeQuestionBank.swift in Sources */,
+				4BBBD6F328247E1F004EE824 /* SoundViewController.swift in Sources */,
+				4B29C3932836D55F00674B1C /* ThirdModeQuestionBank.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4B696EE92821CF8300791932 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4B696EEA2821CF8300791932 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		4B696EEE2821CF8300791932 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4B696EEF2821CF8300791932 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		4B696EF22821CF8300791932 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		4B696EF32821CF8300791932 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4B696EF52821CF8300791932 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FruitGame/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metroed.FruitGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4B696EF62821CF8300791932 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FruitGame/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metroed.FruitGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B696EDB2821CF8200791932 /* Build configuration list for PBXProject "FruitGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B696EF22821CF8300791932 /* Debug */,
+				4B696EF32821CF8300791932 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4B696EF42821CF8300791932 /* Build configuration list for PBXNativeTarget "FruitGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B696EF52821CF8300791932 /* Debug */,
+				4B696EF62821CF8300791932 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4B696ED82821CF8200791932 /* Project object */;
+}

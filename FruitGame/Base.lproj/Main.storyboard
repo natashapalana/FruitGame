@@ -1,0 +1,1593 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="nkj-GN-7JK">
+    <device id="retina6_7" orientation="landscape" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Fruit Game-->
+        <scene sceneID="bUU-fC-ONp">
+            <objects>
+                <viewController id="FhR-jf-lTq" customClass="MainViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="LVT-ga-Dtn">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="9" translatesAutoresizingMaskIntoConstraints="NO" id="8MX-3M-acP">
+                                <rect key="frame" x="64" y="64" width="798" height="300"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fruit Game" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="w4R-Lx-Rqc">
+                                        <rect key="frame" x="0.0" y="0.0" width="798" height="42.666666666666664"/>
+                                        <fontDescription key="fontDescription" name="Chalkduster" family="Chalkduster" pointSize="33"/>
+                                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="Chalkduster" family="Chalkduster" pointSize="50"/>
+                                        </variation>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qV2-ZX-Eyu">
+                                        <rect key="frame" x="0.0" y="51.666666666666671" width="798" height="42.333333333333329"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                        <state key="normal" title="NAMES">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="Cot-F3-zdF" kind="show" id="rLP-uS-1xv"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Cey-IO-u2B">
+                                        <rect key="frame" x="0.0" y="103" width="798" height="42.666666666666657"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                        <state key="normal" title="SOUNDS">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="8pV-Dm-6Ck" kind="show" id="fI0-To-P12"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="sZ4-Dn-f97">
+                                        <rect key="frame" x="0.0" y="154.66666666666666" width="798" height="42.333333333333343"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                        <state key="normal" title="LEARN">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="BYZ-38-t0r" kind="show" identifier="Learn" id="v9I-gw-bt4"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="62V-n1-SfC">
+                                        <rect key="frame" x="0.0" y="206" width="798" height="42.666666666666657"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                        <state key="normal" title="MULTIPLE CHOICE">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="YiE-50-hJr" kind="show" id="dKk-X2-MKr"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="dQk-SC-q2o">
+                                        <rect key="frame" x="0.0" y="257.66666666666669" width="798" height="42.333333333333314"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="28"/>
+                                        <state key="normal" title="MATCHING">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="Sgx-DW-w7v" kind="show" id="7FC-cd-SLZ"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="wfi-Hw-Y1M"/>
+                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                        <constraints>
+                            <constraint firstItem="8MX-3M-acP" firstAttribute="top" secondItem="wfi-Hw-Y1M" secondAttribute="top" constant="20" id="27O-Ki-iH4"/>
+                            <constraint firstItem="8MX-3M-acP" firstAttribute="centerY" secondItem="LVT-ga-Dtn" secondAttribute="centerY" id="3Tm-5q-fb4"/>
+                            <constraint firstItem="8MX-3M-acP" firstAttribute="leading" secondItem="wfi-Hw-Y1M" secondAttribute="leading" constant="20" id="MUN-3T-zQU"/>
+                            <constraint firstItem="8MX-3M-acP" firstAttribute="centerX" secondItem="LVT-ga-Dtn" secondAttribute="centerX" id="m69-3I-AeF"/>
+                            <constraint firstItem="wfi-Hw-Y1M" firstAttribute="trailing" secondItem="8MX-3M-acP" secondAttribute="trailing" constant="20" id="zvi-f5-h1C"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Fruit Game" id="K6h-J0-08v"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="1XY-gF-G8n" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="897" y="-987"/>
+        </scene>
+        <!--Match 1-->
+        <scene sceneID="RjH-yC-0CF">
+            <objects>
+                <viewController id="S62-bv-d4y" customClass="SoundViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="6Nm-Y0-0IM">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="bme-mQ-n3G">
+                                <rect key="frame" x="313" y="87.666666666666686" width="300" height="275"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Guess which fruit matches the sound" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iC7-Os-Qqx">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="20"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20" id="WQH-Td-tUm">
+                                                <variation key="heightClass=regular" constant="40"/>
+                                            </constraint>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="sg2-uH-hsd">
+                                        <rect key="frame" x="0.0" y="20" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Xng-on-jp2">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Pineapple" image="Pineapple"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="1Sm-y6-iO0"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RfG-AK-mIA">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Grape" image="Grape"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="tcO-st-hzq"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="t17-Db-n2e">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Watermelon" image="Watermelon"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="omG-eW-as2"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ugo-cs-jPg">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Lemon" image="Lemon"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="xzQ-VN-nVZ"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="zRz-fP-M3h">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="xHj-xs-IU0">
+                                        <rect key="frame" x="0.0" y="95" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Opl-22-pNH">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Avocado" image="Avocado"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="hFh-m8-ldh"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="y3L-Za-AZU">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Apple" image="Apple"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="plP-vb-KZE"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eDS-yZ-ebd">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Banana" image="Banana"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="yKL-xe-Oio"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qHz-7c-fg2">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Coconut" image="Coconut"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="Y9F-9D-Cb5"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="iGc-d0-eS5">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="YK2-xd-6Zx">
+                                        <rect key="frame" x="0.0" y="170" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GfL-67-2Sa">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Mango" image="Mango"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="hJ0-6X-6zm"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xFF-bE-5tc">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Orange" image="Orange"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="5AU-mF-cAz"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hCk-lA-r8t">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Cherry" image="Cherry"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="TfP-jg-ePp"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="hei-og-bZl">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Peach" image="Peach"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="S62-bv-d4y" eventType="touchUpInside" id="eSN-4O-HqB"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="kZj-MF-D9c">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="UoM-my-QLh">
+                                        <rect key="frame" x="0.0" y="245" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="gCD-Az-PfZ">
+                                                <rect key="frame" x="0.0" y="0.0" width="148.66666666666666" height="30"/>
+                                                <color key="backgroundColor" red="0.90316611530000002" green="1" blue="0.98052567239999999" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="20"/>
+                                                <state key="normal" title="Play Sound"/>
+                                                <connections>
+                                                    <action selector="playSound:" destination="S62-bv-d4y" eventType="touchUpInside" id="JID-jt-pCH"/>
+                                                </connections>
+                                            </button>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="answer" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YYx-fA-34N">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="148.33333333333331" height="30"/>
+                                                <color key="backgroundColor" red="0.97789276050897345" green="1" blue="0.98859128031339361" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="13"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="msw-K6-xhJ"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="UDU-2k-YvH">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="720"/>
+                                    </constraint>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Luy-do-3vG"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="bme-mQ-n3G" firstAttribute="centerX" secondItem="6Nm-Y0-0IM" secondAttribute="centerX" id="0fN-fs-Bzi"/>
+                            <constraint firstItem="bme-mQ-n3G" firstAttribute="centerY" secondItem="6Nm-Y0-0IM" secondAttribute="centerY" constant="11" id="TGE-CR-Auz">
+                                <variation key="heightClass=regular" constant="10"/>
+                            </constraint>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Match 1" id="OXf-0b-c4A"/>
+                    <connections>
+                        <outlet property="answerLabel" destination="YYx-fA-34N" id="7k7-tL-3ox"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="heA-jf-tD7" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="490" y="1896"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="iFh-Pk-Tg2">
+            <objects>
+                <viewController id="Sgx-DW-w7v" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="21x-4j-wLa">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="4" translatesAutoresizingMaskIntoConstraints="NO" id="FWV-cW-j3a">
+                                <rect key="frame" x="124" y="144" width="678" height="140"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="UuJ-VG-lmH">
+                                        <rect key="frame" x="0.0" y="0.0" width="678" height="68"/>
+                                        <color key="backgroundColor" red="0.56646135259640862" green="0.80533547153184548" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="24"/>
+                                        <state key="normal" title="MATCH 1"/>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="S62-bv-d4y" kind="show" id="ule-bt-CQq"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="st9-0G-BhU">
+                                        <rect key="frame" x="0.0" y="72" width="678" height="68"/>
+                                        <color key="backgroundColor" red="0.56646135259640862" green="0.80533547153184548" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="24"/>
+                                        <state key="normal" title="MATCH 2"/>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="9Qb-m1-B8B" kind="show" id="xmI-Vf-ILV"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="KjR-B5-2Ay"/>
+                        <color key="backgroundColor" systemColor="systemBlueColor"/>
+                        <constraints>
+                            <constraint firstItem="FWV-cW-j3a" firstAttribute="top" secondItem="KjR-B5-2Ay" secondAttribute="top" constant="100" id="9B8-Y6-sJj"/>
+                            <constraint firstItem="FWV-cW-j3a" firstAttribute="centerY" secondItem="21x-4j-wLa" secondAttribute="centerY" id="BbX-Mg-vTO"/>
+                            <constraint firstItem="FWV-cW-j3a" firstAttribute="centerX" secondItem="21x-4j-wLa" secondAttribute="centerX" id="F8i-sc-2Q8"/>
+                            <constraint firstItem="FWV-cW-j3a" firstAttribute="leading" secondItem="KjR-B5-2Ay" secondAttribute="leading" constant="80" id="WLf-bT-8vB"/>
+                            <constraint firstItem="KjR-B5-2Ay" firstAttribute="trailing" secondItem="FWV-cW-j3a" secondAttribute="trailing" constant="80" id="tiP-Mp-nc1"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="aWj-gm-cwJ"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Ohw-0h-nkw" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="926" y="872"/>
+        </scene>
+        <!--Match 2-->
+        <scene sceneID="LMa-Ez-QHR">
+            <objects>
+                <viewController id="9Qb-m1-B8B" customClass="Sound2ndViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="ovd-mF-KUZ">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="fqs-eD-iZ2">
+                                <rect key="frame" x="313" y="87.333333333333343" width="300" height="275.33333333333326"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Guess which fruit matches the sound" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="boB-lZ-9jm">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="20.333333333333332"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="24" id="15k-sz-zCK">
+                                                <variation key="heightClass=regular" constant="40"/>
+                                            </constraint>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="15k-sz-zCK"/>
+                                            </mask>
+                                        </variation>
+                                        <variation key="heightClass=regular">
+                                            <mask key="constraints">
+                                                <include reference="15k-sz-zCK"/>
+                                            </mask>
+                                        </variation>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="7Xy-9U-Ted">
+                                        <rect key="frame" x="0.0" y="20.333333333333343" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="izn-Rb-ahH">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Strawberry" image="Strawberry"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="fuM-Uu-0mv"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bdb-MW-rka">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Papaya" image="Papaya"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="HzK-y8-6LU"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="xTr-Ty-6XV">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Cantaloupe" image="Cantaloupe"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="57T-U1-NGk"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="e2J-WL-Puc">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Grapefruit" image="Grapefruit"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="U49-aQ-tCp"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="sRn-Xn-XbM">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="Kvo-eW-h4Z">
+                                        <rect key="frame" x="0.0" y="95.333333333333314" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nlv-gu-Vp5">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Jackfruit" image="Jackfruit"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="n1c-4r-Fzr"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="9Yz-Bg-XTV">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Blueberries" image="Blueberries"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="ET7-uJ-J2a"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6lh-ED-fku">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Dragon fruit" image="Dragon fruit"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="AFi-rt-ok7"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RHN-M0-k2s">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Plum" image="Plum"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="96y-La-3cm"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="rfK-4w-Mzu">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="3" translatesAutoresizingMaskIntoConstraints="NO" id="qpS-NV-uj2">
+                                        <rect key="frame" x="0.0" y="170.33333333333337" width="300" height="75"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="9" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="bO6-jL-fRJ">
+                                                <rect key="frame" x="0.0" y="0.0" width="72.666666666666671" height="75"/>
+                                                <state key="normal" title="Apricots" image="Apricots"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="yDC-wX-WdC"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="10" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WD1-DH-J7V">
+                                                <rect key="frame" x="75.666666666666686" y="0.0" width="73" height="75"/>
+                                                <state key="normal" title="Kiwi" image="Kiwi"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="YRI-AJ-PB1"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="11" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eDZ-6X-nX0">
+                                                <rect key="frame" x="151.66666666666669" y="0.0" width="72.666666666666686" height="75"/>
+                                                <state key="normal" title="Raspberry" image="Raspberry"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="0PL-O7-wRe"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="12" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="OQr-SF-h9L">
+                                                <rect key="frame" x="227.33333333333334" y="0.0" width="72.666666666666657" height="75"/>
+                                                <state key="normal" title="Pear" image="Pear"/>
+                                                <connections>
+                                                    <action selector="guessAnimal:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="ysg-TC-npI"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="75" id="S0m-yi-R18">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="200"/>
+                                            </constraint>
+                                        </constraints>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" translatesAutoresizingMaskIntoConstraints="NO" id="TUM-sJ-Usq">
+                                        <rect key="frame" x="0.0" y="245.33333333333337" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="F6z-Ar-OmH">
+                                                <rect key="frame" x="0.0" y="0.0" width="150" height="30"/>
+                                                <color key="backgroundColor" red="0.90647952849273272" green="1" blue="0.98083659764477327" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="20"/>
+                                                <state key="normal" title="Play Sound"/>
+                                                <connections>
+                                                    <action selector="playSound:" destination="9Qb-m1-B8B" eventType="touchUpInside" id="4xo-4a-O5a"/>
+                                                </connections>
+                                            </button>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="answer" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="A33-13-1nh">
+                                                <rect key="frame" x="150" y="0.0" width="150" height="30"/>
+                                                <color key="backgroundColor" red="0.97576504949999998" green="1" blue="0.98790663479999996" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                                <nil key="textColor"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="JLt-0h-P4W"/>
+                                        </constraints>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="t0g-55-qvN">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="720"/>
+                                    </constraint>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="v2F-TF-drx"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="fqs-eD-iZ2" firstAttribute="centerY" secondItem="ovd-mF-KUZ" secondAttribute="centerY" constant="11" id="6aL-Md-Fph">
+                                <variation key="heightClass=regular" constant="10"/>
+                            </constraint>
+                            <constraint firstItem="fqs-eD-iZ2" firstAttribute="centerX" secondItem="ovd-mF-KUZ" secondAttribute="centerX" id="Ktf-HN-6ab"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Match 2" id="9kc-In-FqJ">
+                        <barButtonItem key="rightBarButtonItem" title="Home" id="iRR-hO-B8r">
+                            <connections>
+                                <segue destination="jLv-Kr-iN4" kind="unwind" unwindAction="unwindToSoundsWithUnwindSegue:" id="Ehr-IJ-jwu"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="answerLabel" destination="A33-13-1nh" id="C3D-2a-Rrk"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="Uax-RF-Mu5" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="jLv-Kr-iN4" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="1256" y="1895"/>
+        </scene>
+        <!--Sounds-->
+        <scene sceneID="NPL-7X-d9F">
+            <objects>
+                <collectionViewController id="8pV-Dm-6Ck" customClass="SoundsCollectionViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="gmV-61-9Se">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="vzV-S8-COU">
+                            <size key="itemSize" width="140" height="150"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="Sound" id="RbN-Ww-zHe" customClass="SoundCell" customModule="FruitGame" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="140" height="150"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="TCG-dm-er4">
+                                    <rect key="frame" x="0.0" y="0.0" width="140" height="150"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="LKQ-vr-jiE">
+                                            <rect key="frame" x="10" y="10" width="120" height="120"/>
+                                        </imageView>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstAttribute="bottom" secondItem="LKQ-vr-jiE" secondAttribute="bottom" constant="20" symbolic="YES" id="SwK-AZ-CbK"/>
+                                        <constraint firstItem="LKQ-vr-jiE" firstAttribute="top" secondItem="TCG-dm-er4" secondAttribute="top" constant="10" id="ZQm-vu-Fdd"/>
+                                        <constraint firstAttribute="trailing" secondItem="LKQ-vr-jiE" secondAttribute="trailing" constant="10" id="or4-3c-xSm"/>
+                                        <constraint firstItem="LKQ-vr-jiE" firstAttribute="leading" secondItem="TCG-dm-er4" secondAttribute="leading" constant="10" id="uEH-Uk-UmX"/>
+                                    </constraints>
+                                </collectionViewCellContentView>
+                                <size key="customSize" width="140" height="150"/>
+                                <connections>
+                                    <outlet property="imageView" destination="LKQ-vr-jiE" id="4sq-Y3-iQf"/>
+                                </connections>
+                            </collectionViewCell>
+                        </cells>
+                        <connections>
+                            <outlet property="dataSource" destination="8pV-Dm-6Ck" id="rQT-je-8rE"/>
+                            <outlet property="delegate" destination="8pV-Dm-6Ck" id="njt-tS-H5Q"/>
+                        </connections>
+                    </collectionView>
+                    <navigationItem key="navigationItem" title="Sounds" id="weM-Ex-gkM"/>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="VU9-QA-YhR" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1890" y="-1010.3703703703703"/>
+        </scene>
+        <!--Learn-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="RandomViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="QRs-QM-B34">
+                                <rect key="frame" x="313" y="80.000000000000014" width="300" height="235.33333333333337"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hey kids!" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6Nx-d0-opN">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="30"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="30" id="QxS-fk-fJ1"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Bold" family="Chalkboard SE" pointSize="24"/>
+                                        <color key="textColor" systemColor="systemRedColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Wanna learn the name of the fruits?" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DQE-to-lqI">
+                                        <rect key="frame" x="0.0" y="30" width="300" height="27.666666666666671"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="28" id="e8c-qP-nFd"/>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" name="GranthaSangamMN-Bold" family="Grantha Sangam MN" pointSize="16"/>
+                                        <color key="textColor" systemColor="systemOrangeColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="e8c-qP-nFd"/>
+                                            </mask>
+                                        </variation>
+                                        <variation key="heightClass=regular">
+                                            <mask key="constraints">
+                                                <include reference="e8c-qP-nFd"/>
+                                            </mask>
+                                        </variation>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleAspectFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="zfS-pr-BuV">
+                                        <rect key="frame" x="0.0" y="57.66666666666665" width="300" height="27.666666666666664"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Just press the PLAY button" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ihX-QL-UIr">
+                                                <rect key="frame" x="0.0" y="0.0" width="300" height="27.666666666666668"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="28" id="xsv-A3-fnq"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="GranthaSangamMN-Bold" family="Grantha Sangam MN" pointSize="16"/>
+                                                <color key="textColor" systemColor="systemBlueColor"/>
+                                                <nil key="highlightedColor"/>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="xsv-A3-fnq"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <mask key="constraints">
+                                                        <include reference="xsv-A3-fnq"/>
+                                                    </mask>
+                                                </variation>
+                                            </label>
+                                        </subviews>
+                                    </stackView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="starter" adjustsImageSizeForAccessibilityContentSizeCategory="YES" translatesAutoresizingMaskIntoConstraints="NO" id="UA4-as-qiG">
+                                        <rect key="frame" x="0.0" y="85.333333333333343" width="300" height="150"/>
+                                        <color key="tintColor" systemColor="systemIndigoColor"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="150" id="wcl-5k-jLn">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="490"/>
+                                            </constraint>
+                                        </constraints>
+                                    </imageView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="300" id="qA0-SE-ni0">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="600"/>
+                                    </constraint>
+                                </constraints>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" spacing="29" translatesAutoresizingMaskIntoConstraints="NO" id="hNX-Ay-huU">
+                                <rect key="frame" x="438" y="316.33333333333331" width="50" height="50"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleAspectFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="6gj-Hb-ccl">
+                                        <rect key="frame" x="0.0" y="0.0" width="50" height="50"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="50" id="Wzq-10-gZz">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="100"/>
+                                            </constraint>
+                                            <constraint firstAttribute="width" secondItem="6gj-Hb-ccl" secondAttribute="height" multiplier="1:1" id="oBd-Lw-fVi"/>
+                                        </constraints>
+                                        <state key="normal" title="Button" image="play" backgroundImage="play"/>
+                                        <connections>
+                                            <action selector="buttonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="M2o-Uq-9w7"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" red="0.98028594260000002" green="0.9804533124" blue="0.98027533290000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="QRs-QM-B34" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="0dc-Ap-uJg"/>
+                            <constraint firstItem="QRs-QM-B34" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" multiplier="0.9" constant="5" id="1HG-38-Xfx">
+                                <variation key="heightClass=regular" constant="10"/>
+                            </constraint>
+                            <constraint firstItem="hNX-Ay-huU" firstAttribute="top" secondItem="QRs-QM-B34" secondAttribute="bottom" constant="1" id="eWh-pc-9NM"/>
+                            <constraint firstItem="hNX-Ay-huU" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="zQD-pP-Rv1"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Learn" largeTitleDisplayMode="always" id="PwB-X9-rdY">
+                        <barButtonItem key="backBarButtonItem" title="Back" id="Wip-1e-rke"/>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="imageView" destination="UA4-as-qiG" id="Eou-DJ-FH3"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-50" y="196"/>
+        </scene>
+        <!--Names-->
+        <scene sceneID="cJv-yo-lM4">
+            <objects>
+                <collectionViewController id="Cot-F3-zdF" customClass="FruitCollectionViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <collectionView key="view" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" dataMode="prototypes" id="RS5-gY-Zpd">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="Xdb-bu-dwE">
+                            <size key="itemSize" width="128" height="128"/>
+                            <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                            <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                            <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                        </collectionViewFlowLayout>
+                        <cells>
+                            <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="Fruit" id="r1E-PP-3Mc" customClass="FruitCell" customModule="FruitGame" customModuleProvider="target">
+                                <rect key="frame" x="0.0" y="0.0" width="140" height="180"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" id="UlO-Ei-1kj">
+                                    <rect key="frame" x="0.0" y="0.0" width="140" height="180"/>
+                                    <autoresizingMask key="autoresizingMask"/>
+                                    <subviews>
+                                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="DzE-IY-4Fr">
+                                            <rect key="frame" x="10" y="10" width="120" height="120"/>
+                                            <constraints>
+                                                <constraint firstAttribute="height" constant="120" id="G1i-OP-KNb"/>
+                                                <constraint firstAttribute="width" constant="120" id="ew6-rl-Mcx"/>
+                                            </constraints>
+                                        </imageView>
+                                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="fok-QM-ilF">
+                                            <rect key="frame" x="10" y="134" width="120" height="40"/>
+                                            <constraints>
+                                                <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="120" id="IPb-eR-9aO"/>
+                                                <constraint firstAttribute="height" constant="40" id="XY9-PI-7Xc"/>
+                                            </constraints>
+                                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                            <nil key="textColor"/>
+                                            <nil key="highlightedColor"/>
+                                        </label>
+                                    </subviews>
+                                    <constraints>
+                                        <constraint firstItem="fok-QM-ilF" firstAttribute="leading" secondItem="UlO-Ei-1kj" secondAttribute="leading" constant="10" id="2Dn-Ho-4oM"/>
+                                        <constraint firstAttribute="bottom" secondItem="fok-QM-ilF" secondAttribute="bottom" constant="6" id="2zF-BV-8Fg"/>
+                                        <constraint firstItem="fok-QM-ilF" firstAttribute="top" secondItem="DzE-IY-4Fr" secondAttribute="bottom" constant="4" id="CwY-95-oqh"/>
+                                        <constraint firstAttribute="trailing" secondItem="DzE-IY-4Fr" secondAttribute="trailing" constant="10" id="ErP-sr-bzw"/>
+                                        <constraint firstAttribute="trailing" secondItem="fok-QM-ilF" secondAttribute="trailing" constant="10" id="EsE-Qb-5ig"/>
+                                        <constraint firstItem="DzE-IY-4Fr" firstAttribute="leading" secondItem="UlO-Ei-1kj" secondAttribute="leading" constant="10" id="Uud-JP-CWi"/>
+                                        <constraint firstItem="DzE-IY-4Fr" firstAttribute="top" secondItem="UlO-Ei-1kj" secondAttribute="top" constant="10" id="Xz6-OX-bwQ"/>
+                                    </constraints>
+                                </collectionViewCellContentView>
+                                <size key="customSize" width="140" height="180"/>
+                                <connections>
+                                    <outlet property="imageView" destination="DzE-IY-4Fr" id="2cP-Wj-ZC4"/>
+                                    <outlet property="name" destination="fok-QM-ilF" id="ATw-rW-0ym"/>
+                                </connections>
+                            </collectionViewCell>
+                        </cells>
+                        <connections>
+                            <outlet property="dataSource" destination="Cot-F3-zdF" id="wHI-xr-aaL"/>
+                            <outlet property="delegate" destination="Cot-F3-zdF" id="TOw-OZ-QDn"/>
+                        </connections>
+                    </collectionView>
+                    <navigationItem key="navigationItem" title="Names" id="Din-jV-wLm"/>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="wlf-Na-Wcx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-749" y="196"/>
+        </scene>
+        <!--View Controller-->
+        <scene sceneID="8Ci-Ue-rel">
+            <objects>
+                <viewController id="YiE-50-hJr" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="6AH-1d-q7z">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="9" translatesAutoresizingMaskIntoConstraints="NO" id="oze-Ie-thx">
+                                <rect key="frame" x="124" y="144" width="678" height="183"/>
+                                <subviews>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GPJ-PC-Gze">
+                                        <rect key="frame" x="0.0" y="0.0" width="678" height="55"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="29"/>
+                                        <state key="normal" title="FRUITS 1">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="zuo-Nk-RAa" kind="show" id="I2S-BO-ZNB"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="RHr-K0-xt1">
+                                        <rect key="frame" x="0.0" y="64" width="678" height="55"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="29"/>
+                                        <state key="normal" title="FRUITS 2">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="z3q-JQ-y8E" kind="show" id="1nx-OW-SnT"/>
+                                        </connections>
+                                    </button>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ocb-nJ-YRb">
+                                        <rect key="frame" x="0.0" y="128" width="678" height="55"/>
+                                        <color key="backgroundColor" red="0.74249674310000002" green="0.77721772249999999" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="29"/>
+                                        <state key="normal" title="FRUITS 3">
+                                            <color key="titleColor" systemColor="systemIndigoColor"/>
+                                        </state>
+                                        <variation key="heightClass=regular-widthClass=regular">
+                                            <fontDescription key="fontDescription" name="ChalkboardSE-Regular" family="Chalkboard SE" pointSize="40"/>
+                                        </variation>
+                                        <connections>
+                                            <segue destination="Iuh-tV-aYA" kind="show" id="7QN-SC-h8B"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Mgn-bq-rhy"/>
+                        <color key="backgroundColor" systemColor="systemIndigoColor"/>
+                        <constraints>
+                            <constraint firstItem="oze-Ie-thx" firstAttribute="top" secondItem="Mgn-bq-rhy" secondAttribute="top" constant="100" id="Hra-nD-6rG"/>
+                            <constraint firstItem="oze-Ie-thx" firstAttribute="centerX" secondItem="6AH-1d-q7z" secondAttribute="centerX" id="Vu7-4m-SOS"/>
+                            <constraint firstItem="oze-Ie-thx" firstAttribute="leading" secondItem="Mgn-bq-rhy" secondAttribute="leading" constant="80" id="XXx-Xg-QV3"/>
+                            <constraint firstItem="Mgn-bq-rhy" firstAttribute="trailing" secondItem="oze-Ie-thx" secondAttribute="trailing" constant="80" id="lgo-WB-VsT"/>
+                            <constraint firstItem="Mgn-bq-rhy" firstAttribute="bottom" secondItem="oze-Ie-thx" secondAttribute="bottom" constant="80" id="u5m-u0-IFa"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="DMF-6C-0LA"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="CCe-eE-65z" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1890" y="196"/>
+        </scene>
+        <!--Fruits 3-->
+        <scene sceneID="F1y-JH-UY3">
+            <objects>
+                <viewController id="Iuh-tV-aYA" customClass="ThirdModeViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="TJP-aY-naq">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="13" translatesAutoresizingMaskIntoConstraints="NO" id="PJH-kX-5pw">
+                                <rect key="frame" x="313" y="88.000000000000014" width="300" height="252.33333333333337"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="4oZ-tW-DEs">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="130"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="300" id="ke9-Ue-7gS">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="600"/>
+                                            </constraint>
+                                            <constraint firstAttribute="height" constant="130" id="xi2-ZU-EOX">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="400"/>
+                                            </constraint>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="IYc-9t-g0H">
+                                        <rect key="frame" x="0.0" y="143" width="300" height="20.333333333333343"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20.5" id="95p-aX-SzN">
+                                                <variation key="heightClass=regular" constant="40"/>
+                                            </constraint>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="95p-aX-SzN"/>
+                                            </mask>
+                                        </variation>
+                                        <variation key="heightClass=regular">
+                                            <mask key="constraints">
+                                                <include reference="95p-aX-SzN"/>
+                                            </mask>
+                                        </variation>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="qXu-CM-ePo">
+                                        <rect key="frame" x="0.0" y="176.33333333333331" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ehn-zP-fN5">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="FoI-Ha-wFJ">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="FoI-Ha-wFJ"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <mask key="constraints">
+                                                        <include reference="FoI-Ha-wFJ"/>
+                                                    </mask>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="Iuh-tV-aYA" eventType="touchUpInside" id="Ugx-27-kcc"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="AJv-ge-ouR">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="Iuh-tV-aYA" eventType="touchUpInside" id="4Tb-J7-w8L"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="9I8-fk-HFE">
+                                        <rect key="frame" x="0.0" y="219.33333333333331" width="300" height="33"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jMZ-i8-gfD">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="33"/>
+                                                <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="Uub-fl-WWM">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="Uub-fl-WWM"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <mask key="constraints">
+                                                        <include reference="Uub-fl-WWM"/>
+                                                    </mask>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="Iuh-tV-aYA" eventType="touchUpInside" id="fD0-ra-g8h"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="vXn-pd-aou">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="33"/>
+                                                <color key="backgroundColor" systemColor="systemPurpleColor"/>
+                                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="Iuh-tV-aYA" eventType="touchUpInside" id="Jfu-Lc-Ffd"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="66" translatesAutoresizingMaskIntoConstraints="NO" id="RGQ-Uk-NWd">
+                                <rect key="frame" x="0.0" y="381" width="882" height="18"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="XX/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="naJ-YU-j6j">
+                                        <rect key="frame" x="0.0" y="0.0" width="408" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="G3T-PP-6IP">
+                                        <rect key="frame" x="474" y="0.0" width="408" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="18" id="UlK-EX-sVe">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="50"/>
+                                    </constraint>
+                                </constraints>
+                                <variation key="default">
+                                    <mask key="constraints">
+                                        <exclude reference="UlK-EX-sVe"/>
+                                    </mask>
+                                </variation>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <mask key="constraints">
+                                        <include reference="UlK-EX-sVe"/>
+                                    </mask>
+                                </variation>
+                            </stackView>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="Bbg-1W-RAA">
+                                <rect key="frame" x="44" y="403" width="838" height="4"/>
+                                <color key="progressTintColor" systemColor="systemBlueColor"/>
+                            </progressView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6kU-eo-vej"/>
+                        <color key="backgroundColor" red="0.91486607039833034" green="0.88678354773494283" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="Bbg-1W-RAA" firstAttribute="leading" secondItem="6kU-eo-vej" secondAttribute="leading" id="4Ac-ed-zRy"/>
+                            <constraint firstItem="PJH-kX-5pw" firstAttribute="centerY" secondItem="TJP-aY-naq" secondAttribute="centerY" id="EJ7-zu-siO"/>
+                            <constraint firstItem="6kU-eo-vej" firstAttribute="trailing" secondItem="RGQ-Uk-NWd" secondAttribute="trailing" id="Gra-kK-DbK"/>
+                            <constraint firstItem="6kU-eo-vej" firstAttribute="trailing" secondItem="Bbg-1W-RAA" secondAttribute="trailing" id="StK-Df-vjj"/>
+                            <constraint firstItem="Bbg-1W-RAA" firstAttribute="bottom" secondItem="6kU-eo-vej" secondAttribute="bottom" id="agy-gR-O4F"/>
+                            <constraint firstItem="PJH-kX-5pw" firstAttribute="centerX" secondItem="TJP-aY-naq" secondAttribute="centerX" id="iFJ-9V-0Fs"/>
+                            <constraint firstItem="RGQ-Uk-NWd" firstAttribute="leading" secondItem="TJP-aY-naq" secondAttribute="leading" id="zJ7-0t-zw9"/>
+                            <constraint firstItem="6kU-eo-vej" firstAttribute="bottom" secondItem="RGQ-Uk-NWd" secondAttribute="bottom" constant="8" id="zT7-CX-kzj"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Fruits 3" id="zhk-sx-ysB">
+                        <barButtonItem key="rightBarButtonItem" title="Home" id="MKV-nW-nc6">
+                            <connections>
+                                <segue destination="WnY-BL-O2d" kind="unwind" unwindAction="unwindToSoundsWithUnwindSegue:" id="Nep-o8-NcI"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="fruitView" destination="4oZ-tW-DEs" id="ZnU-hT-tPy"/>
+                        <outlet property="optionA" destination="ehn-zP-fN5" id="LPK-pQ-lrR"/>
+                        <outlet property="optionB" destination="AJv-ge-ouR" id="sYF-IF-Ovm"/>
+                        <outlet property="optionC" destination="jMZ-i8-gfD" id="AFr-ZC-Q7N"/>
+                        <outlet property="optionD" destination="vXn-pd-aou" id="qbd-4V-U7t"/>
+                        <outlet property="progressView" destination="Bbg-1W-RAA" id="OA4-nM-36e"/>
+                        <outlet property="questionCounter" destination="naJ-YU-j6j" id="Ie5-Ac-BcM"/>
+                        <outlet property="questionLabel" destination="IYc-9t-g0H" id="OPX-SV-J1A"/>
+                        <outlet property="scoreLabel" destination="G3T-PP-6IP" id="xfy-gb-cfV"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="V9A-dL-U7y" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="WnY-BL-O2d" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="3281" y="1281"/>
+        </scene>
+        <!--Fruits 2-->
+        <scene sceneID="NkW-o6-N0t">
+            <objects>
+                <viewController id="z3q-JQ-y8E" customClass="SecondModeViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="mmM-QQ-W66">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="13" translatesAutoresizingMaskIntoConstraints="NO" id="6ft-Ay-tXl">
+                                <rect key="frame" x="313" y="89.333333333333329" width="300" height="249.33333333333337"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="UEO-FK-R0F">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="130"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="130" id="4cf-dC-ha3">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="400"/>
+                                            </constraint>
+                                            <constraint firstAttribute="width" constant="300" id="gWQ-2P-us2">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="600"/>
+                                            </constraint>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ahd-7A-OyM">
+                                        <rect key="frame" x="0.0" y="143" width="300" height="20.333333333333343"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20.5" id="pa7-Rz-B2v">
+                                                <variation key="heightClass=regular" constant="40"/>
+                                            </constraint>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="pa7-Rz-B2v"/>
+                                            </mask>
+                                        </variation>
+                                        <variation key="heightClass=regular">
+                                            <mask key="constraints">
+                                                <include reference="pa7-Rz-B2v"/>
+                                            </mask>
+                                        </variation>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Ggr-Xf-b9o">
+                                        <rect key="frame" x="0.0" y="176.33333333333337" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GDx-l2-fAT">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="Ljo-jI-gSV">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="z3q-JQ-y8E" eventType="touchUpInside" id="Wc3-GP-BUV"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="X7J-TZ-fa1">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="z3q-JQ-y8E" eventType="touchUpInside" id="HD9-nu-Jee"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="siH-8H-yt9">
+                                        <rect key="frame" x="0.0" y="219.33333333333337" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="nHW-Vg-BjA">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="z3q-JQ-y8E" eventType="touchUpInside" id="gnh-gZ-Msg"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="f69-Jj-0fo">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemPinkColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="cbg-g2-XEc">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <state key="normal" title="Button">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="cbg-g2-XEc"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <mask key="constraints">
+                                                        <include reference="cbg-g2-XEc"/>
+                                                    </mask>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="z3q-JQ-y8E" eventType="touchUpInside" id="MY1-bb-7TN"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="66" translatesAutoresizingMaskIntoConstraints="NO" id="QHw-xf-Wo5">
+                                <rect key="frame" x="44" y="381" width="838" height="18"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="XX/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="iq7-qf-V2B">
+                                        <rect key="frame" x="0.0" y="0.0" width="386" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bbv-Hd-lae">
+                                        <rect key="frame" x="452" y="0.0" width="386" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="18" id="97x-b1-uPm">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="50"/>
+                                    </constraint>
+                                </constraints>
+                                <variation key="default">
+                                    <mask key="constraints">
+                                        <exclude reference="97x-b1-uPm"/>
+                                    </mask>
+                                </variation>
+                                <variation key="heightClass=regular-widthClass=regular">
+                                    <mask key="constraints">
+                                        <include reference="97x-b1-uPm"/>
+                                    </mask>
+                                </variation>
+                            </stackView>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="de5-ea-Hj6">
+                                <rect key="frame" x="44" y="403" width="838" height="4"/>
+                                <color key="progressTintColor" systemColor="systemPurpleColor"/>
+                            </progressView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="Noq-qb-ifF"/>
+                        <color key="backgroundColor" red="1" green="0.83030230392271864" blue="0.83161885745735376" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="6ft-Ay-tXl" firstAttribute="centerX" secondItem="mmM-QQ-W66" secondAttribute="centerX" id="AF9-C1-exd"/>
+                            <constraint firstItem="6ft-Ay-tXl" firstAttribute="centerY" secondItem="mmM-QQ-W66" secondAttribute="centerY" id="KRc-uu-VqF"/>
+                            <constraint firstItem="Noq-qb-ifF" firstAttribute="trailing" secondItem="de5-ea-Hj6" secondAttribute="trailing" id="Ta7-PU-8Cq"/>
+                            <constraint firstItem="QHw-xf-Wo5" firstAttribute="leading" secondItem="Noq-qb-ifF" secondAttribute="leading" id="kzo-Qg-0dI"/>
+                            <constraint firstItem="de5-ea-Hj6" firstAttribute="bottom" secondItem="Noq-qb-ifF" secondAttribute="bottom" id="lJk-Jl-Iyv"/>
+                            <constraint firstItem="de5-ea-Hj6" firstAttribute="leading" secondItem="Noq-qb-ifF" secondAttribute="leading" id="sTV-f1-YJC"/>
+                            <constraint firstItem="Noq-qb-ifF" firstAttribute="trailing" secondItem="QHw-xf-Wo5" secondAttribute="trailing" id="tE7-0O-Dkz"/>
+                            <constraint firstItem="Noq-qb-ifF" firstAttribute="bottom" secondItem="QHw-xf-Wo5" secondAttribute="bottom" constant="8" id="zhn-fM-xRB"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Fruits 2" id="kqT-gd-bnX">
+                        <barButtonItem key="rightBarButtonItem" title="Home" id="eeL-Kc-8Gd">
+                            <connections>
+                                <segue destination="wug-Tc-eiH" kind="unwind" unwindAction="unwindToSoundsWithUnwindSegue:" id="bT8-QJ-EXw"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="fruitView" destination="UEO-FK-R0F" id="uyO-Ih-4Yq"/>
+                        <outlet property="optionA" destination="GDx-l2-fAT" id="07l-7F-Fx0"/>
+                        <outlet property="optionB" destination="X7J-TZ-fa1" id="vKo-6b-ajd"/>
+                        <outlet property="optionC" destination="nHW-Vg-BjA" id="ROr-R5-NyP"/>
+                        <outlet property="optionD" destination="f69-Jj-0fo" id="GW0-yB-2f8"/>
+                        <outlet property="progressView" destination="de5-ea-Hj6" id="uwE-58-sM7"/>
+                        <outlet property="questionCounter" destination="iq7-qf-V2B" id="hAh-YO-jGL"/>
+                        <outlet property="questionLabel" destination="Ahd-7A-OyM" id="nZ2-0R-fuS"/>
+                        <outlet property="scoreLabel" destination="Bbv-Hd-lae" id="IL6-S7-BQA"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aXb-7Y-vsi" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="wug-Tc-eiH" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="3282" y="349"/>
+        </scene>
+        <!--Fruits 1-->
+        <scene sceneID="liU-nk-rk9">
+            <objects>
+                <viewController id="zuo-Nk-RAa" customClass="FirstModeViewController" customModule="FruitGame" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="mOs-kf-VWr">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="428"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="66" translatesAutoresizingMaskIntoConstraints="NO" id="ROy-Wu-HtS">
+                                <rect key="frame" x="44" y="379" width="838" height="18"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="XX/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wqh-6v-xha">
+                                        <rect key="frame" x="0.0" y="0.0" width="386" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mhw-Wh-Hxe">
+                                        <rect key="frame" x="452" y="0.0" width="386" height="18"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="heightClass=regular">
+                                            <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                        </variation>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="18" id="viS-4U-BDh">
+                                        <variation key="heightClass=regular-widthClass=regular" constant="50"/>
+                                    </constraint>
+                                </constraints>
+                            </stackView>
+                            <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" spacing="13" translatesAutoresizingMaskIntoConstraints="NO" id="h56-Pk-3aY">
+                                <rect key="frame" x="313" y="89.333333333333329" width="300" height="249.33333333333337"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="C8V-pS-51g">
+                                        <rect key="frame" x="0.0" y="0.0" width="300" height="130"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="130" id="Ou5-Zd-pdY">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="400"/>
+                                            </constraint>
+                                            <constraint firstAttribute="width" constant="300" id="ldv-bx-nbC">
+                                                <variation key="heightClass=regular-widthClass=regular" constant="600"/>
+                                            </constraint>
+                                        </constraints>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="xDl-Tb-UR2">
+                                        <rect key="frame" x="0.0" y="143" width="300" height="20.333333333333343"/>
+                                        <constraints>
+                                            <constraint firstAttribute="height" constant="20.5" id="Mp6-42-5xf">
+                                                <variation key="heightClass=regular" constant="40"/>
+                                            </constraint>
+                                        </constraints>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                        <variation key="default">
+                                            <mask key="constraints">
+                                                <exclude reference="Mp6-42-5xf"/>
+                                            </mask>
+                                        </variation>
+                                        <variation key="heightClass=regular">
+                                            <mask key="constraints">
+                                                <include reference="Mp6-42-5xf"/>
+                                            </mask>
+                                        </variation>
+                                    </label>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="t3g-Lb-Nnh">
+                                        <rect key="frame" x="0.0" y="176.33333333333337" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WaO-nv-yC3">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="ARj-G7-EaL">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <state key="normal" title="A. Orange">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="ARj-G7-EaL"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <mask key="constraints">
+                                                        <include reference="ARj-G7-EaL"/>
+                                                    </mask>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="zuo-Nk-RAa" eventType="touchUpInside" id="aEZ-3B-s0U"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="a1y-6O-5HX">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                                <state key="normal" title="B. Apple">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="zuo-Nk-RAa" eventType="touchUpInside" id="PpN-7t-rhW"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                    <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="10" translatesAutoresizingMaskIntoConstraints="NO" id="Oj6-YY-738">
+                                        <rect key="frame" x="0.0" y="219.33333333333337" width="300" height="30"/>
+                                        <subviews>
+                                            <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="XYL-uK-1dj">
+                                                <rect key="frame" x="0.0" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="30" id="hgG-lC-cIk">
+                                                        <variation key="heightClass=regular" constant="60"/>
+                                                    </constraint>
+                                                </constraints>
+                                                <state key="normal" title="C. Lemon">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="default">
+                                                    <mask key="constraints">
+                                                        <exclude reference="hgG-lC-cIk"/>
+                                                    </mask>
+                                                </variation>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                    <mask key="constraints">
+                                                        <include reference="hgG-lC-cIk"/>
+                                                    </mask>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="zuo-Nk-RAa" eventType="touchUpInside" id="aWa-uz-XIT"/>
+                                                </connections>
+                                            </button>
+                                            <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="BGf-6v-rn3">
+                                                <rect key="frame" x="155" y="0.0" width="145" height="30"/>
+                                                <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                                <state key="normal" title="D. Grape">
+                                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                </state>
+                                                <variation key="heightClass=regular">
+                                                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                                </variation>
+                                                <connections>
+                                                    <action selector="answerPressed:" destination="zuo-Nk-RAa" eventType="touchUpInside" id="Ubp-ka-UaC"/>
+                                                </connections>
+                                            </button>
+                                        </subviews>
+                                    </stackView>
+                                </subviews>
+                            </stackView>
+                            <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" translatesAutoresizingMaskIntoConstraints="NO" id="LdX-fY-Mpg">
+                                <rect key="frame" x="44" y="403" width="838" height="4"/>
+                                <color key="progressTintColor" systemColor="systemPinkColor"/>
+                            </progressView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="4r5-SD-5Bl"/>
+                        <color key="backgroundColor" red="0.84315743295637946" green="0.92122953233119387" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstItem="4r5-SD-5Bl" firstAttribute="trailing" secondItem="ROy-Wu-HtS" secondAttribute="trailing" id="FUa-nJ-pbk"/>
+                            <constraint firstItem="h56-Pk-3aY" firstAttribute="centerX" secondItem="mOs-kf-VWr" secondAttribute="centerX" id="d5s-pI-hx8"/>
+                            <constraint firstItem="4r5-SD-5Bl" firstAttribute="trailing" secondItem="LdX-fY-Mpg" secondAttribute="trailing" id="glf-xk-H1D"/>
+                            <constraint firstItem="LdX-fY-Mpg" firstAttribute="top" secondItem="ROy-Wu-HtS" secondAttribute="bottom" constant="6" id="iMh-DQ-gsU"/>
+                            <constraint firstItem="LdX-fY-Mpg" firstAttribute="leading" secondItem="4r5-SD-5Bl" secondAttribute="leading" id="lMc-zY-jRL"/>
+                            <constraint firstItem="4r5-SD-5Bl" firstAttribute="bottom" secondItem="LdX-fY-Mpg" secondAttribute="bottom" id="peC-m2-Y8f"/>
+                            <constraint firstItem="ROy-Wu-HtS" firstAttribute="leading" secondItem="4r5-SD-5Bl" secondAttribute="leading" id="qra-tJ-LhB"/>
+                            <constraint firstItem="h56-Pk-3aY" firstAttribute="centerY" secondItem="mOs-kf-VWr" secondAttribute="centerY" id="wiX-09-S6z"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" title="Fruits 1" id="hdY-bU-aGs">
+                        <barButtonItem key="rightBarButtonItem" title="Home" id="RrC-8y-eQw">
+                            <connections>
+                                <segue destination="SoJ-Hv-kLE" kind="unwind" unwindAction="unwindToSoundsWithUnwindSegue:" id="N1r-2n-bId"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <connections>
+                        <outlet property="fruitView" destination="C8V-pS-51g" id="2Nh-UP-U0R"/>
+                        <outlet property="optionA" destination="WaO-nv-yC3" id="ZBJ-Y7-lMz"/>
+                        <outlet property="optionB" destination="a1y-6O-5HX" id="bE4-fz-xU0"/>
+                        <outlet property="optionC" destination="XYL-uK-1dj" id="kkF-44-k6V"/>
+                        <outlet property="optionD" destination="BGf-6v-rn3" id="5cs-sR-k57"/>
+                        <outlet property="progressView" destination="LdX-fY-Mpg" id="GbB-6t-Xac"/>
+                        <outlet property="questionCounter" destination="wqh-6v-xha" id="d0r-Im-eVP"/>
+                        <outlet property="questionLabel" destination="xDl-Tb-UR2" id="a85-TA-xk8"/>
+                        <outlet property="scoreLabel" destination="Mhw-Wh-Hxe" id="4ie-IX-fx6"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="BdF-VB-4X8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <exit id="SoJ-Hv-kLE" userLabel="Exit" sceneMemberID="exit"/>
+            </objects>
+            <point key="canvasLocation" x="3283" y="-433"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="v2X-JS-OVC">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="nkj-GN-7JK" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="Knc-SQ-Vlr">
+                        <rect key="frame" x="0.0" y="0.0" width="926" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="FhR-jf-lTq" kind="relationship" relationship="rootViewController" id="epJ-tW-ukn"/>
+                    </connections>
+                </navigationController>
+                <progressView opaque="NO" contentMode="scaleToFill" verticalHuggingPriority="750" progress="0.5" id="3sI-ql-FkA">
+                    <rect key="frame" x="0.0" y="0.0" width="428" height="4"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <color key="progressTintColor" systemColor="systemPinkColor"/>
+                </progressView>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="6vL-pe-fxr" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+                <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" spacing="66" id="KDQ-EN-3Yq">
+                    <rect key="frame" x="0.0" y="0.0" width="428" height="20.666666666666668"/>
+                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="XX/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qW3-a1-oqG">
+                            <rect key="frame" x="0.0" y="0.0" width="181" height="20.666666666666668"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Score/10" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AQP-N4-1H8">
+                            <rect key="frame" x="247" y="0.0" width="181" height="20.666666666666668"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="BEh-lp-9yf"/>
+                </stackView>
+                <navigationItem id="A8J-Bv-TlV">
+                    <barButtonItem key="rightBarButtonItem" title="Home" id="d8I-FW-13n"/>
+                </navigationItem>
+            </objects>
+            <point key="canvasLocation" x="-165" y="-988"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="Apple" width="400" height="400"/>
+        <image name="Apricots" width="400" height="400"/>
+        <image name="Avocado" width="400" height="400"/>
+        <image name="Banana" width="400" height="400"/>
+        <image name="Blueberries" width="400" height="400"/>
+        <image name="Cantaloupe" width="400" height="400"/>
+        <image name="Cherry" width="400" height="400"/>
+        <image name="Coconut" width="400" height="400"/>
+        <image name="Dragon fruit" width="400" height="400"/>
+        <image name="Grape" width="400" height="400"/>
+        <image name="Grapefruit" width="400" height="400"/>
+        <image name="Jackfruit" width="400" height="400"/>
+        <image name="Kiwi" width="400" height="400"/>
+        <image name="Lemon" width="400" height="400"/>
+        <image name="Mango" width="400" height="400"/>
+        <image name="Orange" width="400" height="400"/>
+        <image name="Papaya" width="400" height="400"/>
+        <image name="Peach" width="400" height="400"/>
+        <image name="Pear" width="400" height="400"/>
+        <image name="Pineapple" width="400" height="400"/>
+        <image name="Plum" width="400" height="400"/>
+        <image name="Raspberry" width="400" height="400"/>
+        <image name="Strawberry" width="400" height="400"/>
+        <image name="Watermelon" width="400" height="400"/>
+        <image name="play" width="800" height="800"/>
+        <image name="starter" width="800" height="800"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemIndigoColor">
+            <color red="0.34509803921568627" green="0.33725490196078434" blue="0.83921568627450982" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemOrangeColor">
+            <color red="1" green="0.58431372549019611" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPurpleColor">
+            <color red="0.68627450980392157" green="0.32156862745098042" blue="0.87058823529411766" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemRedColor">
+            <color red="1" green="0.23137254901960785" blue="0.18823529411764706" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
